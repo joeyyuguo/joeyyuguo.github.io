@@ -46,6 +46,16 @@ a:hover { color: #000; text-decoration-color: #000; }
 .note { color: #555; }
 .footnote { color: var(--muted); font-size: 13px; }
 sup { line-height: 0; }
+.publication-list h3 a { color: inherit; text-decoration-color: #bbb; }
+.publication-list h3 a:hover { text-decoration-color: #000; }
+
+.paper-page .back-link { margin-bottom: 26px; font-size: 14px; }
+.back-link a { color: var(--muted); text-decoration: none; }
+.back-link a:hover { color: #000; }
+.paper-header { margin-bottom: 36px; }
+.paper-page .paper-kind { margin: 0 0 6px; color: var(--muted); font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; }
+.paper-page h1 { margin: 0 0 14px; color: var(--heading); font-size: 27px; font-weight: 500; line-height: 1.3; }
+.paper-page .paper-authors { margin-bottom: 6px; font-size: 16px; }
 
 .dated-list { margin: 0; padding: 0; list-style: none; }
 .dated-list li { display: grid; grid-template-columns: 90px 1fr; gap: 18px; padding: 10px 0; border-bottom: 1px solid #eee; }
@@ -102,6 +112,7 @@ sup { line-height: 0; }
   .name-cn { margin-bottom: 6px; }
   .profile-links { grid-column: 2; margin-top: 10px; padding-top: 10px; }
   .main-content h2 { font-size: 23px; }
+  .paper-page h1 { font-size: 23px; }
   .site-footer { width: min(100% - 28px, 700px); }
 }
 
